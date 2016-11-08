@@ -1,11 +1,12 @@
 ## Studied
 1. [Maaten L., Hinton G. Visualizing data using t-SNE //Journal of Machine Learning Research. – 2008.](http://www.jmlr.org/papers/volume9/vandermaaten08a/vandermaaten08a.pdf)
 2. [Van Der Maaten L. Accelerating t-SNE using tree-based algorithms //Journal of machine learning research. – 2014.](http://www.jmlr.org/papers/volume15/vandermaaten14a/source/vandermaaten14a.pdf)
-3. 
+
 
 ## Viewed
 1. [Hinton G. E., Roweis S. T. Stochastic neighbor embedding //Advances in neural information processing systems. – 2002.](http://machinelearning.wustl.edu/mlpapers/paper_files/AA45.pdf)
-2. [Yang Z., Peltonen J., Kaski S. Optimization Equivalence of Divergences Improves Neighbor Embedding //ICML. – 2014.](http://www.jmlr.org/proceedings/papers/v32/yange14.pdf)
+2. [Yang Z., Peltonen J., Kaski S. Optimization Equivalence of Divergences Improves Neighbor Embedding //ICML. – 2014.](http://www.jmlr.org/proceedings/papers/v32/yange14.pdf)  
+They prove something related to "equality" of graph- and point-visualization approaches, and give examples of performance of t-SNE with respect to graph visualization (in context of their ws-SNE approach superiority).
 3. [Biuk-Aghai R. P. Visualizing co-authorship networks in online Wikipedia //2006 International Symposium on Communications and Information Technologies. – IEEE, 2006.](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.699.8448&rep=rep1&type=pdf)
 
 
