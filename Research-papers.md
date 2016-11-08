@@ -12,7 +12,8 @@ They prove something related to "equality" of graph- and point-visualization app
 
 ## To read
 1. [Venna J. et al. Information retrieval perspective to nonlinear dimensionality reduction for data visualization //Journal of Machine Learning Research. – 2010.](http://jmlr.org/papers/volume11/venna10a/venna10a.pdf)
-2. [Vladymyrov M., Carreira-Perpinan M. Partial-Hessian strategies for fast learning of nonlinear embeddings //arXiv preprint arXiv:1206.4646. – 2012.](http://machinelearning.wustl.edu/mlpapers/paper_files/ICML2012Vladymyrov_199.pdf)
+2. [Vladymyrov M., Carreira-Perpinan M. Partial-Hessian strategies for fast learning of nonlinear embeddings //arXiv preprint arXiv:1206.4646. – 2012.](http://machinelearning.wustl.edu/mlpapers/paper_files/ICML2012Vladymyrov_199.pdf)  
+
 ### On visualizing clustered overlapping data
 3. [Vihrovs J. et al. An inverse distance-based potential field function for overlapping point set visualization //Information Visualization Theory and Applications (IVAPP), 2014 International Conference on. – IEEE, 2014.](https://www.researchgate.net/profile/Valdis_Krebs/publication/286317129_An_inverse_distance-based_potential_field_function_for_overlapping_point_set_visualization/links/566b153208aea0892c4be9af.pdf)
 4. [Santamaría R., Therón R. Overlapping clustered graphs: co-authorship networks visualization //International Symposium on Smart Graphics. – Springer Berlin Heidelberg, 2008.](https://pdfs.semanticscholar.org/0ddc/35863eb5d7028f4b5be99312f3b20d2a1b01.pdf)
