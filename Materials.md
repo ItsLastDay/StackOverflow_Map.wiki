@@ -1,8 +1,10 @@
 # Articles
+1. [VP trees: A data structure for finding stuff fast](http://stevehanov.ca/blog/index.php?id=130)  
+An article, from which bhtsne implementation of Vantage Point trees originates.
 
 # Videos
 
-1. [Design at large](https://www.youtube.com/watch?v=EMD106bB2vY).  
+1. [Design at Large - Laurens van der Maaten, Visualizing Data Using Embeddings](https://www.youtube.com/watch?v=EMD106bB2vY).  
 Interesting points: 
  * PCA preserves global structure, while t-SNE aims local structure (nearest neighbours);
  * Student-t distribution permits us to place dissimilar points farther on the map;
@@ -13,9 +15,6 @@ we can use matrix rows as points;
  * in order to plot **co-authorship or synonim data we can use multiple maps t-SNE**. The number of maps
 can be choosed by the value of KL divergence as a function of number of maps;
  * larger datasets can have perplexity higher than 50.
-
-
-2. bla
 
 
 # Research Papers
