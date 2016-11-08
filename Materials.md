@@ -1,3 +1,25 @@
+# Articles
+
+# Videos
+
+1. [Design at large](https://www.youtube.com/watch?v=EMD106bB2vY).  
+Interesting points: 
+ * PCA preserves global structure, while t-SNE aims local structure (nearest neighbours);
+ * Student-t distribution permits us to place dissimilar points farther on the map;
+ * we can use t-SNE to evaluate our machine learning feature design (i.e. features for similar objects are similar);
+ * we can use t-SNE to observe data weaknesses (e.g. denormalization);
+ * matrix factorization is used (in machine learning), because it allows compact representation of data, plus
+we can use matrix rows as points;
+ * in order to plot **co-authorship or synonim data we can use multiple maps t-SNE**. The number of maps
+can be choosed by the value of KL divergence as a function of number of maps;
+ * larger datasets can have perplexity higher than 50.
+
+
+2. bla
+
+
+# Research Papers
+
 ## Studied
 1. [Maaten L., Hinton G. Visualizing data using t-SNE //Journal of Machine Learning Research. – 2008.](http://www.jmlr.org/papers/volume9/vandermaaten08a/vandermaaten08a.pdf)
 2. [Van Der Maaten L. Accelerating t-SNE using tree-based algorithms //Journal of machine learning research. – 2014.](http://www.jmlr.org/papers/volume15/vandermaaten14a/source/vandermaaten14a.pdf)
