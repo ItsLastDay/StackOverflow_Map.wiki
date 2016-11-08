@@ -1,0 +1,18 @@
+## Studied
+1. [Maaten L., Hinton G. Visualizing data using t-SNE //Journal of Machine Learning Research. – 2008.](http://www.jmlr.org/papers/volume9/vandermaaten08a/vandermaaten08a.pdf)
+2. [Van Der Maaten L. Accelerating t-SNE using tree-based algorithms //Journal of machine learning research. – 2014.](http://www.jmlr.org/papers/volume15/vandermaaten14a/source/vandermaaten14a.pdf)
+3. 
+
+## Viewed
+1. [Hinton G. E., Roweis S. T. Stochastic neighbor embedding //Advances in neural information processing systems. – 2002.](http://machinelearning.wustl.edu/mlpapers/paper_files/AA45.pdf)
+2. [Yang Z., Peltonen J., Kaski S. Optimization Equivalence of Divergences Improves Neighbor Embedding //ICML. – 2014.](http://www.jmlr.org/proceedings/papers/v32/yange14.pdf)
+3. [Biuk-Aghai R. P. Visualizing co-authorship networks in online Wikipedia //2006 International Symposium on Communications and Information Technologies. – IEEE, 2006.](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.699.8448&rep=rep1&type=pdf)
+
+
+## To read
+1. [Venna J. et al. Information retrieval perspective to nonlinear dimensionality reduction for data visualization //Journal of Machine Learning Research. – 2010.](http://jmlr.org/papers/volume11/venna10a/venna10a.pdf)
+2. [Vladymyrov M., Carreira-Perpinan M. Partial-Hessian strategies for fast learning of nonlinear embeddings //arXiv preprint arXiv:1206.4646. – 2012.](http://machinelearning.wustl.edu/mlpapers/paper_files/ICML2012Vladymyrov_199.pdf)
+### On visualizing clustered overlapping data
+3. [Vihrovs J. et al. An inverse distance-based potential field function for overlapping point set visualization //Information Visualization Theory and Applications (IVAPP), 2014 International Conference on. – IEEE, 2014.](https://www.researchgate.net/profile/Valdis_Krebs/publication/286317129_An_inverse_distance-based_potential_field_function_for_overlapping_point_set_visualization/links/566b153208aea0892c4be9af.pdf)
+4. [Santamaría R., Therón R. Overlapping clustered graphs: co-authorship networks visualization //International Symposium on Smart Graphics. – Springer Berlin Heidelberg, 2008.](https://pdfs.semanticscholar.org/0ddc/35863eb5d7028f4b5be99312f3b20d2a1b01.pdf)
+5. [Vehlow C., Beck F., Weiskopf D. The state of the art in visualizing group structures in graphs //Eurographics Conference on Visualization (EuroVis)-STARs. – 2015.](http://www.corinna-vehlow.com/wp-content/uploads/2015/08/Vehlow_2015_Eurovis15_STAR-Visualizing-Group-Structures-in-Graphs.pdf)
