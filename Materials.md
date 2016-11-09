@@ -62,4 +62,5 @@ They prove something related to "equality" of graph- and point-visualization app
 3. [Cookiecutter Data Science](http://drivendata.github.io/cookiecutter-data-science/) project structure.  
   * `src` and `data` folders;
   * `visualization` folder inside `src`;
+  * analysis is a DAG, so [make](https://bost.ocks.org/mike/make/) is a good choice;
   * data is immutable, always include raw data (or at least give a script to obtain it). 
