@@ -44,6 +44,13 @@ They prove something related to "equality" of graph- and point-visualization app
 
 
 ## Related to project structure and Python
-0. [Sharing Your Side Projects Online](https://www.youtube.com/watch?v=uRul8QdYvqQ)
+0. [Sharing Your Side Projects Online](https://www.youtube.com/watch?v=uRul8QdYvqQ) and [Good Enough Practices for Scientific Computing](https://swcarpentry.github.io/good-enough-practices-in-scientific-computing/)  
+  * include runnable examples (and walk-throughs). Jupyter notebooks even allow .js code inside;
+  * README should provide: context for a project, build instructions, limitations, example output;
+  * you should provide a test (small) data set for user to work on, so that he/she is sure the environment is ok;
+  * you should provide explicit dependencies (`requirements.txt`);
+  * `import click` - with this you can make CLI interface;
+  * `make` is ok even for non-C++ commands;
+  * always engineer: nice variable names, separated functions, etc.
 1. [Generators: The Final Frontier](https://www.youtube.com/watch?v=5-qadlG7tWo)
 2. [Stop Writing Classes](https://www.youtube.com/watch?v=o9pEzgHorH0)
