@@ -59,3 +59,7 @@ They prove something related to "equality" of graph- and point-visualization app
   * always engineer: nice variable names, separated functions, etc.
 1. [Generators: The Final Frontier](https://www.youtube.com/watch?v=5-qadlG7tWo)
 2. [Stop Writing Classes](https://www.youtube.com/watch?v=o9pEzgHorH0)
+3. [Cookiecutter Data Science](http://drivendata.github.io/cookiecutter-data-science/) project structure.  
+  * `src` and `data` folders;
+  * `visualization` folder inside `src`;
+  * data is immutable, always include raw data (or at least give a script to obtain it). 
