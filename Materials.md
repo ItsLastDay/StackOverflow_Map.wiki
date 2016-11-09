@@ -1,8 +1,13 @@
 # Articles
 1. [VP trees: A data structure for finding stuff fast](http://stevehanov.ca/blog/index.php?id=130)  
-An article, from which bhtsne implementation of Vantage Point trees originates;
+An article, from which `bhtsne`'s implementation of Vantage Point trees originates;
 2. [How to use t-SNE effectively](http://distill.pub/2016/misread-tsne/)  
-Article talks about common pitfalls when interpreting t-SNE results.
+Article talks about common pitfalls when interpreting t-SNE results:  
+  * perplexity really matters;
+  * cluster sizes on a plot mean nothing;
+  * distance between clusters means nothing;
+  * **random noise doesn't always look random**;
+  * observed shapes are not reliable.
 
 # Videos
 
