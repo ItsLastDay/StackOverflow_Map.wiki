@@ -41,3 +41,9 @@ They prove something related to "equality" of graph- and point-visualization app
 3. [Vihrovs J. et al. An inverse distance-based potential field function for overlapping point set visualization //Information Visualization Theory and Applications (IVAPP), 2014 International Conference on. – IEEE, 2014.](https://www.researchgate.net/profile/Valdis_Krebs/publication/286317129_An_inverse_distance-based_potential_field_function_for_overlapping_point_set_visualization/links/566b153208aea0892c4be9af.pdf)
 4. [Santamaría R., Therón R. Overlapping clustered graphs: co-authorship networks visualization //International Symposium on Smart Graphics. – Springer Berlin Heidelberg, 2008.](https://pdfs.semanticscholar.org/0ddc/35863eb5d7028f4b5be99312f3b20d2a1b01.pdf)
 5. [Vehlow C., Beck F., Weiskopf D. The state of the art in visualizing group structures in graphs //Eurographics Conference on Visualization (EuroVis)-STARs. – 2015.](http://www.corinna-vehlow.com/wp-content/uploads/2015/08/Vehlow_2015_Eurovis15_STAR-Visualizing-Group-Structures-in-Graphs.pdf)
+
+
+## Related to project structure and Python
+0. [Sharing Your Side Projects Online](https://www.youtube.com/watch?v=uRul8QdYvqQ)
+1. [Generators: The Final Frontier](https://www.youtube.com/watch?v=5-qadlG7tWo)
+2. [Stop Writing Classes](https://www.youtube.com/watch?v=o9pEzgHorH0)
