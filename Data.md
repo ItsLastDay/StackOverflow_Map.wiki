@@ -1,7 +1,7 @@
 This page elaborates on what data we use and how do we process it.
 
 ## Overview
-[Stack Overflow](http://stackoverflow.com/) is a question-and-answer website for programming-related questions. Each question has one or more [tags](http://stackoverflow.com/tags) associated with it.  
+[Stack Overflow](http://stackoverflow.com/) is a question-and-answer website for programming-related questions. Each question has one or more [tags](http://stackoverflow.com/tags) associated with it. At the time of writing there are approximately 65.000 tags.  
 We consider two tags _related_ if they are assigned to the same question. The more questions are shared between two particular tags, the more they are related. What we do is:
   - obtain information about questions and tags from Stack Overflow;
   - leave only relevant information for our problem (number of questions shared by any two tags);
@@ -69,3 +69,8 @@ zzt-oop	-4.1544	16.883
 ######END TSV
 ```
 This is sufficient to start generating a map.
+
+## Example data
+We provide an example dataset, which is a valid subset of all Stack Overflow tags. It was manually gathered from [Data Explorer](http://data.stackexchange.com/help) using this [query](http://data.stackexchange.com/stackoverflow/query/550335/build-a-small-adjacency-matrix-seeded-from-one-tag).  
+Those are 376 tags that share at least one question with the `logarithm` tag. We store each element of the adjacency matrix in `logarithm.csv`, as well as mapping from tag ids to names.  
+The process of visualizing example dataset is very similar to the described above. 
