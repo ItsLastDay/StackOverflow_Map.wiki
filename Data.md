@@ -18,6 +18,8 @@ dump. That version contains mostly question metadata, which is sufficient for ou
 We download two files from StackLite (`questions.csv.gz` and `question_tags.csv.gz`) and store them in `raw` folder.
 
 ## Intermediate data
+
+### Relevant information
 First, we convert StackLite data and get 3 files: `posts.csv` (contains question id, creation date), `post_tag.csv` (contains pairs of <question id, tag id>) and `tags.csv` (contains tag id, tag name).
 
 ### Adjacency matrix
