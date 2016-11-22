@@ -37,6 +37,7 @@ Example:
 6:
 7: 33,6 95,1 106,2 228,1 1098,1 1547,4 1906,1 3196,5
 ```
+`id_to_tag_name.txt` is stored alongside this matrix in order to retrieve tag name given id.
 
 ### Nearest neighbour matrix
 In order to use t-SNE (more precisely, the [bhtsne](https://github.com/lvdmaaten/bhtsne) implementation), we convert our adjacency matrix into a nearest neighbour matrix. For every tag, we perform a Dijkstra's algorithm and find K=155 nearest neighbours (maybe indirect), as well as distance to that neighbour. Tags are renumbered to `0..number_of_tags - 1` before finding nearest neighbours, so we also store a file called `adj_id_to_nn_id.txt`, which provides mapping from tag id in the adjacency matrix to tag id in the nearest neighbour matrix.  
