@@ -9,9 +9,8 @@ We consider two tags _related_ if they are assigned to the same question. The mo
 
 ## Raw data
 Stack Overflow database is fairly accessible for data scientists.
-There is a .torrent [dump](https://archive.org/details/stackexchange) of Stack Exchange data, which is updated 
-approximately bi-yearly. It is a snapshot of some particular database state.    
+There is a .torrent [dump](https://archive.org/details/stackexchange) of Stack Exchange data (i.e. all sites under Stack Exchange umbrella, including Stack Overflow), which is updated 
+approximately bi-yearly. It is a snapshot of some particular database state. We could use it for our analysis.   
 
-### StackLite
-There is a githup repo called [StackLite](https://github.com/dgrtwo/StackLite), that provides minified version of the 
-dump. That version contains mostly question metadata, which is sufficient for our needs (because it includes tags).
+But hopefully, there is a githup repo called [StackLite](https://github.com/dgrtwo/StackLite), that provides minified version of the 
+dump. That version contains mostly question metadata, which is sufficient for our needs (because it includes relationships between tags and questions).
