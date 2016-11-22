@@ -1,0 +1,1 @@
+This page elaborates on what data we use and how do we process it.
