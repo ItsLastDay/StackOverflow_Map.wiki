@@ -48,3 +48,24 @@ Example rows:
 6: 29,9.00355 4,10.2083 265,11.3719 6282,11.4855 1013,12.8675
 9: 8,10.2039 1,12.0656 283,12.1757 74,12.3212 29,12.7001
 ```
+
+## Processed data
+We put output from our modified `bhtsne` version in `processed` directory as `raw_tsne_output.txt`. It shows regular output from t-SNE (used input parameters, iteration timing, etc.) as well as tab-separated triples of the form:
+```
+######START TSV
+name	x	y
+#	-4.40369	16.8293
+asp.net	-6.66582	-11.9767
+#-+-	-4.40616	16.8284
++	-4.40498	16.8306
+.net	-5.12879	-9.24884
+.net-2.0	-4.40527	16.8236
+winforms	-4.21825	-10.4839
+-session	-4.39632	16.8212
+...
+zimbra-talk	6.40564	2.99697
+zone-files	-4.1544	16.883
+zzt-oop	-4.1544	16.883
+######END TSV
+```
+This is sufficient to start generating a map.
