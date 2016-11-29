@@ -68,6 +68,18 @@ x	y
 -4.1544	16.883
 ######END TSV
 ```
+
+We also store some additional information in `id_to_additional_info_2016-10-10.csv`, e.g.:  
+```
+Id,name,PostCount
+0,.bash-profile,7
+1,cygwin,43
+2,visual-studio-2015,303
+3,windows,586
+4,.htaccess,341
+5,amazon-web-services,602
+```
+
 This is sufficient to start generating a map.
 
 ## Example data
