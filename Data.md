@@ -69,7 +69,7 @@ x	y
 ######END TSV
 ```
 
-We also store some additional information in `id_to_additional_info_2016-10-10.csv`, e.g.:  
+We also store some additional information in `id_to_additional_info.csv`, e.g.:  
 ```
 Id,name,PostCount
 0,.bash-profile,7
