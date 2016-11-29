@@ -39,8 +39,8 @@ Example:
 ```
 
 ### Nearest neighbour matrix
-In order to use t-SNE (more precisely, the [bhtsne](https://github.com/lvdmaaten/bhtsne) implementation), we convert our adjacency matrix into a nearest neighbour matrix. For every tag, we perform a Dijkstra's algorithm and find K=155 nearest neighbours (maybe indirect), as well as distance to that neighbour. Tags are renumbered to `0..number_of_tags - 1` before finding nearest neighbours, so we also store a file called `adj_id_to_nn_id.txt`, which provides mapping from tag id in the adjacency matrix to tag id in the nearest neighbour matrix.  
-Also, `id_to_tag_name.txt` is stored alongside this matrix in order to retrieve tag name given id from nearest neighbour matrix.  
+In order to use t-SNE (more precisely, the [bhtsne](https://github.com/lvdmaaten/bhtsne) implementation), we convert our adjacency matrix into a nearest neighbour matrix. For every tag, we perform a Dijkstra's algorithm and find K=155 nearest neighbours (maybe indirect), as well as distance to that neighbour. Tags are renumbered to `0..number_of_tags - 1` before finding nearest neighbours, so we also store a file called `adj_id_to_nn_id.txt`, which provides mapping from tag id in the adjacency matrix to tag id in the nearest neighbour matrix. This information is used for obtaining additional information about every tag (precisely, for matching tags with pieces of information) later in the pipeline.  
+ 
   
 Example rows:
 ```
@@ -53,19 +53,19 @@ Example rows:
 We put output from our modified `bhtsne` version in `processed` directory as `raw_tsne_output.txt`. It shows regular output from t-SNE (used input parameters, iteration timing, etc.) as well as tab-separated triples of the form:
 ```
 ######START TSV
-name	x	y
-#	-4.40369	16.8293
-asp.net	-6.66582	-11.9767
-#-+-	-4.40616	16.8284
-+	-4.40498	16.8306
-.net	-5.12879	-9.24884
-.net-2.0	-4.40527	16.8236
-winforms	-4.21825	-10.4839
--session	-4.39632	16.8212
+x	y
+-4.40369	16.8293
+-6.66582	-11.9767
+-4.40616	16.8284
+-4.40498	16.8306
+-5.12879	-9.24884
+-4.40527	16.8236
+-4.21825	-10.4839
+-4.39632	16.8212
 ...
-zimbra-talk	6.40564	2.99697
-zone-files	-4.1544	16.883
-zzt-oop	-4.1544	16.883
+6.40564	2.99697
+-4.1544	16.883
+-4.1544	16.883
 ######END TSV
 ```
 This is sufficient to start generating a map.
