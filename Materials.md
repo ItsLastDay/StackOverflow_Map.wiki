@@ -64,3 +64,7 @@ They prove something related to "equality" of graph- and point-visualization app
   * `visualization` folder inside `src`;
   * analysis is a DAG, so [make](https://bost.ocks.org/mike/make/) is a good choice;
   * data is immutable, always include raw data (or at least give a script to obtain it). 
+
+## Related to deploying and performance of the server
+1. [Understanding resource timing](https://developers.google.com/web/tools/chrome-devtools/network-performance/understanding-resource-timing): how to interpret timings in chrome developer panel. It says that only 6 images can be concurrently downloaded from a single web-server in HTTP/1.1 manner. So we need to do HTTP 2.0;
+2. [Guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-nginx-with-http-2-support-on-ubuntu-16-04) on how to set up NGINX with http2 support.
